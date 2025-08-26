@@ -1,0 +1,23 @@
+{
+  "name": "stremio-txnhh-addon",
+  "version": "1.0.0",
+  "description": "Stremio addon for TXNHH.com Chinese content",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "txnhh",
+    "chinese",
+    "streaming"
+  ]
+}
